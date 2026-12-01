@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v2.23.1] - 2026-12-01
+
 - Use block instead of flex for figures and captions in PDFs
 
 ## [v2.23.0] - 2026-11-16
